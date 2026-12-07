@@ -1,0 +1,80 @@
+/* Farben und Schrift für den dunklen Serienüberblick. */
+:root {
+  color-scheme: dark;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #101512;
+  color: #f2f4ee;
+}
+/* Einheitliche Abstände und Boxgrößen. */
+* { box-sizing: border-box; }
+/* Entfernt den Browserrand und füllt die Bildschirmhöhe. */
+body { margin: 0; min-height: 100vh; }
+/* Zentriert den Inhalt und begrenzt seine Breite. */
+.seite { max-width: 1080px; margin: 0 auto; padding: 72px 28px 32px; }
+/* Stellt Titelbereich und Anzahl nebeneinander. */
+.kopf { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 38px; }
+/* Kleine grüne Zeile über dem Titel. */
+.augenbraue { margin: 0 0 12px; color: #a6d887; font-size: 11px; font-weight: 700; letter-spacing: 2px; }
+/* Gestaltet den großen Seitentitel. */
+h1 { margin: 0; font-size: clamp(36px, 7vw, 58px); letter-spacing: -2px; }
+/* Hebt den Titelpunkt farblich hervor. */
+h1 span { color: #a6d887; }
+/* Setzt die kurze Erklärung unter den Titel. */
+.intro { margin: 12px 0 0; color: #a1aaa2; font-size: 15px; line-height: 1.6; }
+/* Zeigt die Anzahl der Serien dezent an. */
+.anzahl { margin: 0 0 5px; color: #778078; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; }
+/* Formular für neue Serien: Felder wachsen und brechen um. */
+.formular { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+/* Gemeinsame Optik für Felder und Buttons. */
+.formular input, .formular select, .formular button, .aktionen button { border: 1px solid #29312a; border-radius: 10px; background: #171d19; color: #f2f4ee; font: inherit; font-size: 14px; padding: 10px 12px; }
+/* Eingabefelder nutzen den freien Platz. */
+.formular input { flex: 1 1 150px; min-width: 0; }
+/* Grüner Hauptbutton. */
+.formular button { background: #a6d887; color: #101512; font-weight: 700; cursor: pointer; }
+/* Kleine Buttons auf den Karten. */
+.aktionen { margin: 0; }
+.aktionen button { padding: 6px 10px; font-size: 11px; cursor: pointer; }
+/* Ordnet Karten an und lässt sie bei wenig Platz umbrechen. */
+.liste { display: flex; flex-wrap: wrap; gap: 18px; }
+/* Einheitliches Design für jede Serienkarte. */
+.karte { flex: 1 1 230px; min-width: 0; padding: 22px; border: 1px solid #29312a; border-radius: 14px; background: #171d19; }
+/* Stellt Serienkürzel und Status in eine Zeile. */
+.kartenkopf { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+/* Farbige Buchstabenmarke der Serie. */
+.symbol { display: grid; width: 42px; height: 42px; flex: 0 0 42px; place-items: center; border-radius: 12px; font-size: 18px; font-weight: 700; }
+/* Violette Marke für Severance. */
+.symbol-violett { background: #30283e; color: #c5a9ed; }
+/* Orange Marke für The Bear. */
+.symbol-orange { background: #3a2b23; color: #f0ad79; }
+/* Blaue Marke für Dark. */
+.symbol-blau { background: #223141; color: #9dc9f4; }
+/* Einheitliche Darstellung der Statusetiketten. */
+.status { font-size: 9px; font-weight: 700; letter-spacing: .8px; text-align: right; }
+/* Kennzeichnet Serien auf der Merkliste. */
+.merken { color: #c5a9ed; }
+/* Kennzeichnet Serien, die gerade geschaut werden. */
+.aktuell { color: #a6d887; }
+/* Kennzeichnet bereits gesehene Serien. */
+.gesehen { color: #9dc9f4; }
+/* Zeigt das Genre oberhalb des Serientitels. */
+.genre { margin: 24px 0 7px; color: #89928a; font-size: 9px; font-weight: 700; letter-spacing: 1px; }
+/* Hebt den Namen der Serie hervor. */
+h2 { margin: 0; font-size: 22px; }
+.serienbild { max-width: 100%; width: 150px; height: auto; margin-top: 12px; }
+/* Trennt Staffelinfo und Hinweis optisch ab. */
+.kartenfuss { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 24px; padding-top: 16px; border-top: 1px solid #29312a; }
+/* Zeigt Staffel oder aktuelle Folge an. */
+.info { margin: 0; color: #f2f4ee; font-size: 12px; font-weight: 700; }
+/* Ergänzt die Fortschrittsinfo unaufdringlich. */
+.hinweis { margin: 0; color: #89928a; font-size: 10px; text-align: right; }
+/* Setzt den kurzen Seitenabschluss. */
+footer { margin-top: 30px; color: #778078; font-size: 11px; }
+/* Passt Titel und Karten für schmale Handybildschirme an. */
+@media (max-width: 600px) {
+  /* Stellt Titel und Serienanzahl untereinander. */
+  .kopf { align-items: flex-start; flex-direction: column; gap: 18px; }
+  /* Zeigt jede Karte auf dem Handy in einer eigenen Zeile. */
+  .karte { flex-basis: 100%; }
+  /* Formularfelder und Button füllen die ganze Breite. */
+  .formular input, .formular select, .formular button { flex: 1 1 100%; }
+}

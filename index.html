@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meine Watchlist</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#101512" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+
+</head>
+<body>
+  <main class="seite">
+    <header class="kopf">
+      <div>
+        <p class="augenbraue">DEINE SERIENÜBERSICHT</p>
+        <h1>Meine Watchlist<span>.</span></h1>
+        <p class="intro">Serien, die du sehen möchtest, gerade schaust oder schon gesehen hast.</p>
+      </div>
+      <p class="anzahl">3 SERIEN</p>
+    </header>
+    <form id="formular" class="formular">
+      <input type="hidden" name="nr">
+      <input name="titel" placeholder="Titel" required>
+      <input name="genre" placeholder="Genre (optional)">
+      <input name="info" placeholder="z. B. 2 Staffeln (optional)">
+      <select name="status">
+        <option value="merken">Möchte ich sehen</option>
+        <option value="aktuell">Schaue ich gerade</option>
+        <option value="gesehen">Schon gesehen</option>
+      </select>
+      <button type="submit">Hinzufügen</button>
+    </form>
+    <section class="liste" aria-label="Serien auf meiner Watchlist"></section>
+    <footer>Deine Serien. Dein Überblick.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
